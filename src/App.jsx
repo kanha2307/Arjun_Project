@@ -7,6 +7,12 @@ import Signup from "./screens/signup";
 import Homepage from "./screens/Homepage";
 import keycloak from "./keycloack";
 import Bubbleshoot from "./screens/Bubbleshoot";
+import Reviews from "./screens/Reviews";
+import Profile from "./screens/Profile";
+import Published from "./screens/Published";
+import Card2 from "./components/Card2";
+import Blogs from "./screens/Blogs";
+import Dashboard from "./screens/Dashboard";
 const App = () => {
   // const [authenticated, setAuthenticated] = useState(false);
   // const [loading, setLoading] = useState(true);
@@ -38,12 +44,17 @@ const App = () => {
    
      <BrowserRouter>
       <Routes>
-        <Route path="/home" element={<Home/>}/>
+        <Route path="/" element={<Home/>}/>
         <Route path="/signup" element={<Signup/>}  />
         <Route path="/login" element={<Login/>}/>
         <Route path="/homepage" element={<Homepage />} />
-        <Route path="/homepage" element={<Homepage />} />
-        <Route path="/" element={<Bubbleshoot/>} /> 
+       <Route path="/reviews" element={<Reviews/>}/>
+        <Route path="/bubble" element={<Bubbleshoot/>} /> 
+        <Route path="/profile" element={<Profile/>}/>
+        <Route path="/published" element={<Published/>}/>
+        <Route path="/card" element={<Card2/>}/>
+        <Route path="/blogs" element={<Blogs/>}/>
+        <Route path="/dashboard" element={<Dashboard/>}/>
       </Routes>
     </BrowserRouter>
   )

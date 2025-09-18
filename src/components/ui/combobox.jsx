@@ -18,10 +18,14 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "../../components/ui/popover"
+import { useAppContext } from "../../context/Usercontext"
 
 
 
 export function ExampleCombobox({item,frameworks}) {
+   let {setcategory} = useAppContext()
+   let {setcatname} = useAppContext()
+
   const [open, setOpen] = React.useState(false)
   const [value, setValue] = React.useState("")
 
@@ -47,15 +51,21 @@ export function ExampleCombobox({item,frameworks}) {
             <CommandEmpty>No framework found.</CommandEmpty>
             <CommandGroup>
               {frameworks.map((framework) => (
-                <CommandItem
+                <CommandItem onClick={()=>{
+                  
+                }}
                   key={framework.value}
                   value={framework.value}
                   onSelect={(currentValue) => {
                     setValue(currentValue === value ? "" : currentValue)
                     setOpen(false)
+                    setcategory(true)
+                    setcatname(currentValue)
                   }}
                 >
-                  <CheckIcon
+                  <CheckIcon onClick={()=>{
+                   
+                  }}
                     className={cn(
                       "mr-2 h-4 w-4",
                       value === framework.value ? "opacity-100" : "opacity-0"

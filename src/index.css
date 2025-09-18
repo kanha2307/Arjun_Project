@@ -4,12 +4,10 @@
 
 @font-face {
     font-family: Erode;
-    src: url("../src/assets/fonts/Erode-Regular.ttf");
+    src: url("./assets//");
 }
 
-@theme{
-    --font-erode: Erode, "sans-serif";
-}
+
 
 .bg-pink{
 
@@ -51,3 +49,4 @@
 .popup-shadow {
   box-shadow: 0px 0px 50px 1px rgba(0, 0, 0, 0.5); /* horizontal-offset vertical-offset blur-radius spread-radius color */
 }
+

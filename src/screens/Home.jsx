@@ -8,8 +8,10 @@ import review from "../assets/icons/Reviews.png";
 import Engage from "../assets/icons/Engage.png";
 import view from "../assets/icons/Views.png";
 import Card from "../components/Card";
+import { useNavigate } from "react-router-dom";
 
 const Home = () => {
+ const navigate = useNavigate()
   let data = [
     {
       id: 1,
@@ -108,7 +110,9 @@ const Home = () => {
               </div>
               <div>
                 {" "}
-                <button className="flex justify-between items-center  rounded-[9999px] pt-2 pr-2 pl-[20px] pb-2 bg-[#D762C1] border-[#FF33993D] gap-3">
+                <button onClick={()=>{
+                  navigate("/homepage")
+                }} className="flex justify-between items-center  rounded-[9999px] pt-2 pr-2 pl-[20px] pb-2 bg-[#D762C1] border-[#FF33993D] gap-3">
                   <h1 className="font-semibold text-[20px]  text-white">
                     Contribute
                   </h1>
@@ -133,9 +137,11 @@ const Home = () => {
                 </div>
                 <div>
                   {" "}
-                  <button className="flex justify-between items-center  rounded-[9999px] pt-2 pr-2 pl-[20px] pb-2 bg-[#D762C1] border-[#FF33993D] gap-3">
+                  <button onClick={()=>{
+                    navigate("/reviews")
+                  }} className="flex justify-between items-center  rounded-[9999px] pt-2 pr-2 pl-[20px] pb-2 bg-[#D762C1] border-[#FF33993D] gap-3">
                     <h1 className="font-semibold text-[20px]  text-white">
-                      Contribute
+                      See Reviews
                     </h1>
                     <button className="bg-white rounded-[999px] p-[10px] gap-[10px] ">
                       {" "}
