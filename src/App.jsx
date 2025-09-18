@@ -42,7 +42,7 @@ const App = () => {
   // if (!authenticated) return <div>Not authenticated</div>;
   return (
    
-     <BrowserRouter>
+     <BrowserRouter basename="/Arjun_Project">
       <Routes>
         <Route path="/" element={<Home/>}/>
         <Route path="/signup" element={<Signup/>}  />
